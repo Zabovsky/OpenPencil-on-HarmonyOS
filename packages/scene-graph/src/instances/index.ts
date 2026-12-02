@@ -28,7 +28,6 @@ import { canCreateInstance } from './cycles'
 import { INSTANCE_OVERRIDE_FIELDS, INSTANCE_ROOT_SYNC_PROPS } from './fields'
 import { parseInstanceLayerId } from './layer-ids'
 import { instanceMainComponent } from './main-component'
-import { layerOverrideValue } from './override-values'
 import {
   cloneInstanceOverrideState,
   bindingOverrideField,
@@ -40,6 +39,7 @@ import {
   setInstanceOverride,
   type InstanceOverrideState
 } from './overrides'
+import { layerOverrideValue } from './overrides/values'
 import { bindingProtection, isProtectedSyncField, syncBindingFields } from './protection'
 import { keepOwnShareSizes } from './shares'
 import { followComponentLayers } from './swap'
@@ -93,7 +93,7 @@ export {
   layerOverrideValue,
   overrideValueChanges,
   takeOverrideValuesFromLayers
-} from './override-values'
+} from './overrides/values'
 export { walkInstanceSources } from './source-walk'
 export {
   INSTANCE_FOLLOWED_FIELDS,
