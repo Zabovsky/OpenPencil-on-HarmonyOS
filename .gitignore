@@ -7,6 +7,16 @@ dist-ssr/
 coverage/
 *.tsbuildinfo
 
+# HarmonyOS DevEco / packed web assets (signing stays empty in harmony/build-profile.json5)
+harmony/build/
+harmony/**/build/
+harmony/.hvigor/
+harmony/.idea/
+harmony/local.properties
+harmony/oh_modules/
+harmony/entry/src/main/resources/rawfile/openpencil/**
+!harmony/entry/src/main/resources/rawfile/openpencil/.gitkeep
+
 # Logs
 logs/
 *.log
@@ -115,3 +125,6 @@ packages/scene-graph/wasm/
 
 # The release .deb a snap is packed from (packaging/snap/snapcraft.yaml)
 /packaging/snap/*.deb
+
+# Local toolchain installs (e.g. Python for html-engine stylo on Windows)
+/.tools

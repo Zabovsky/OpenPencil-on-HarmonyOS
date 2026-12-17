@@ -39,6 +39,7 @@ This file holds the repository map and the rules that apply everywhere. Rules fo
 | `packages/docs` | Published VitePress site | `packages/docs/AGENTS.md` |
 | `src` | Tauri/Vite app: services and state in `src/app/**`, views in `src/views/**`, UI in `src/components/**` | `src/AGENTS.md` |
 | `desktop` | Tauri v2 shell, capabilities, native credentials, menus | `desktop/AGENTS.md` |
+| `harmony` | HarmonyOS ArkWeb HAP shell for tablet / 2in1 (MatePad Edge PC mode): packs the web build into rawfile | `harmony/AGENTS.md` |
 | `packaging` | Store and package-manager definitions for the desktop app, one folder per channel (Snap), built from release artifacts | `packaging/AGENTS.md` |
 | `vite` | The app's Vite plugins, aliases, and dev server; `appSourceConfig()` lends the aliases, icons, and build constants to the docs landing | — |
 | `tests` | Central app, integration, E2E, native, and Figma acceptance tests | `tests/AGENTS.md` |
@@ -51,6 +52,7 @@ This file holds the repository map and the rules that apply everywhere. Rules fo
 - `bun run dev:portless` — preferred browser server at `https://open-pencil.localhost`; worktrees get `https://<branch>.open-pencil.localhost` and a sibling `mcp.open-pencil` URL with isolated runtime discovery.
 - `bun run dev` — fixed `http://localhost:1420`; use only for Playwright, Tauri, and Dev Containers.
 - `bun run tauri dev` — desktop app with hot reload.
+- `bun run harmony:pack` — build the web app and copy `dist/` into `harmony/` rawfile for a standalone ArkWeb HAP (default `AppSource.mode = local`; no PC Vite at runtime); `harmony/scripts/start-local-hap.bat` does the same with DevEco hints; `bun run harmony:install-hints` prints sideload and smoke steps.
 - A fresh worktree needs `bun install` and `bun run build:packages` before docs, Storybook, or any workflow that resolves workspace subpath exports; without the package builds those resolve to missing `packages/*/dist` targets.
 - `bun run check` — complete build, lint, type, architecture, docs, package, dependency, security, tooling, and duplication gate.
 - `bun run format` — format and sort imports; `.oxfmtrc.jsonc` names what it leaves alone. `bun run lint` — Oxlint over the repository except `oxlint.json`'s `ignorePatterns`, then type-aware rules over `src` and `packages/*/src`; tests and `test-support` are type-checked by `check:test-types`.

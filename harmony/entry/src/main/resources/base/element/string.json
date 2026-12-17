@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "OpenPencil editor hosted in ArkWeb"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "OpenPencil"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "OpenPencil"
+    },
+    {
+      "name": "permission_internet_reason",
+      "value": "Load the OpenPencil editor and design assets over the network"
+    }
+  ]
+}

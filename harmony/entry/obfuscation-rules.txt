@@ -1,0 +1,2 @@
+# Keep HarmonyOS HAP obfuscation off for the ArkWeb shell.
+-disable-obfuscation
