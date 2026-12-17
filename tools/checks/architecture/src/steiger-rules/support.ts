@@ -35,9 +35,13 @@ export const ROOT_MARKDOWN_ALLOWLIST = new Set([
   'AGENTS.md',
   'CHANGELOG.md',
   'CONTRIBUTING.md',
+  'CONTRIBUTING.ru.md',
+  'LICENSE.ru.md',
   'MAINTAINING.md',
   'README.md',
-  'SECURITY.md'
+  'README.ru.md',
+  'SECURITY.md',
+  'SECURITY.ru.md'
 ])
 export const PACKAGE_ALIASES: Record<string, string> = {
   '#core/': 'packages/core/src/',

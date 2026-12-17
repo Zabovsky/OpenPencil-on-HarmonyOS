@@ -1,11 +1,17 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Ask a question
+  - name: Ask a question (this fork)
+    url: https://github.com/Zabovsky/open-pencil/discussions
+    about: Questions about this fork, HarmonyOS, and MatePad Edge packaging.
+  - name: Ask a question (upstream)
     url: https://github.com/open-pencil/open-pencil/discussions/categories/q-a
-    about: Usage and setup questions get answered in Discussions Q&A.
-  - name: Chat on Discord
+    about: Core OpenPencil usage and setup — upstream Discussions Q&A.
+  - name: Chat on Discord (upstream)
     url: https://discord.gg/4wXc9fuZfm
-    about: Talk to maintainers and other users in the OpenPencil Community server.
-  - name: Report a security vulnerability
+    about: Talk to upstream maintainers and users in the OpenPencil Community server.
+  - name: Report a security vulnerability (this fork)
+    url: https://github.com/Zabovsky/open-pencil/security/advisories/new
+    about: Fork-specific issues (HarmonyOS shell, packaging). See SECURITY.md.
+  - name: Report a security vulnerability (upstream)
     url: https://github.com/open-pencil/open-pencil/security/advisories/new
-    about: Please report security vulnerabilities privately instead of opening a public issue.
+    about: Shared OpenPencil vulnerabilities not specific to this fork.
